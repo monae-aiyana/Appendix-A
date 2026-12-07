@@ -2,6 +2,8 @@
 
 This repository contains the data for the dissertation appendix on RNA ensemble library size and experimental residual dipolar coupling (RDC) availability. It connects each STRAND inventory entry to the outcome of the November 27, 2026 retrieval and, where available, to individual source records. It also documents the TAR benchmark discussed in the appendix.
 
+[Open the Jupyter analysis template](data/benchmarks/TAR-50000-ensemble-template.ipynb) to reproduce the RDC selection scores, chemical-shift fits, and sampling-step comparison.
+
 ## Reproduce Table A.1
 
 | Retrieval status | Workbook entries |

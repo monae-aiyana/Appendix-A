@@ -2,6 +2,8 @@
 
 The chemical-shift comparison holds the selected ensemble size at 20 and changes the available library from 10,000 to 50,000 candidates. The sampling-step comparison changes Monte Carlo search length and selected ensemble size. It is a separate experiment. The prospective simulation design describes planned work.
 
+[Run the Jupyter template](TAR-50000-ensemble-template.ipynb) beside the released data files to reproduce the analyses and plots.
+
 ## Chemical-shift comparison
 
 | File | Contents and use |
