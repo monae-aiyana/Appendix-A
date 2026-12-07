@@ -1,0 +1,13 @@
+source_sheet,source_row,rna_construct,sequence_as_recorded,n1_n3_type,free_conformation_as_recorded,associated_complex,source_description_as_recorded,nmr_experiments_as_recorded,pdb_ids_as_recorded
+NMR Studies on KT,2,U4 spliceosomal RNA - grant construct,5'-GAUCGUAGCCAAUGAGGCUUCGGCCGAGGCGCGAUC,N3,Extended,U4/U6/U5 tri-snRNP Complex,NIH Grant,"Imino 1H 1D, 1H CEST",
+NMR Studies on KT,3,U4-Kt1 original construct,5'-AUCGUGCCAAUGAGGUUUAUCCGAGGCGCGAU,N3,Extended,U4/U6/U5 tri-snRNP Complex,"Falb et. Al., NAR 2010",,
+NMR Studies on KT,4,U4-Kt1 NMR construct,5'-GAUCGUGCCAAUGAGGUU-GCCGAGGCGCGAUC,N3,Extended,U4/U6/U5 tri-snRNP Complex,"Falb et. Al., NAR 2010","Imino 1H 1D, Aromatic C2/6/8, C5H5 HSQC, Trans Hbond 2JHN HNN-COSY, 1h-1H NOESY,13C and 15N TOCSY/NOESY, RDC, Mg2+ titration aromatic C2/C6/C8",2XEB
+NMR Studies on KT,5,B. subtilis tyrS,5'-AGUAAAGAUU-AUGAACU,N3,Extended,ktRNA-tRNA anticodon loop,"Wang and Nikonowicz et. Al., JMB 2011","RDC, CS, 13C T1p relaxation","2KZL, 2KHY"
+NMR Studies on KT,6,U14 snoRNA,5'-GGCACGGUGAUGACCUUCGGGUCUGAGUGCC,N3,Kinked,U14 C/D box bunds SNU13/Snu13p,"Chagot et. Al., Biochimie 2019","RDC, CS",6HYK
+NMR Studies on KT,7,pre-mRNA regulatory site,5'-ACCGGAGUCU-ACGCAGAGAUGGU,N3,Extended,Yeast L30e-mRNA complex,"Williamson et. Al., JMB 1999","CS, NOEs","1CN9, 1T0K"
+NMR Studies on KT,8,Human kt7,5'-GCUCUCUCCAGCGAAGAACUUGGUUGC-GCAACCAAGGGAGCUGGAGAGAGC,N3,Kinked,"kt7-L7Ae, U14 C/D box-L7Ae","Shi et. Al., Nature Chem Biol 2016",,
+Experimental Constructs,2,U4 spliceosomal RNA - modified grant construct,5'-GGCCAAUGAGGCUUCGGCCGAGGCC,N3,Extended,U4/U6/U5 tri-snRNP Complex,,,
+Experimental Constructs,3,mtU4-CG,5'-GGCCAAUGACGCUUCGGCGGAGGCC,N3,Extended,U4/U6/U5 tri-snRNP Complex,,,
+Experimental Constructs,4,mtU4-UC,5'-GGCCAAUGAUGCUUCGGCCGAGGCC,N1,Extended,U4/U6/U5 tri-snRNP Complex,,,
+Experimental Constructs,5,mtU4-UU,5'-GGCCAAUGAUGCUUCGGCUGAGGCC,N3,weakly kinked,U4/U6/U5 tri-snRNP Complex,,,
+Experimental Constructs,6,mtU4-CC,5'-GGCCAAUGACGCUUCGGCCGAGGCC,N1,kinked,U4/U6/U5 tri-snRNP Complex,,,

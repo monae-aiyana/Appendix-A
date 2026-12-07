@@ -1,0 +1,165 @@
+local_sheet,local_cell,residue,condition,local_value_hz,public_value_hz,difference_hz,result,public_source_id,notes
+UUCG-TAR (salt),C3,G17 C8,160 mM NaCl,-4.5,-4.5,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D3,G17 C8,320 mM NaCl,0.2,0.2,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E3,G17 C8,25 mM NaCl; 4 mM MgCl2,0.2,0.2,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),D4,G18 C1',320 mM NaCl,-29.5,-29.5,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),C5,G18 C8,160 mM NaCl,0.3,0.3,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D5,G18 C8,320 mM NaCl,-1.6,-1.6,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E5,G18 C8,25 mM NaCl; 4 mM MgCl2,-1.8,-1.8,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C6,G18 N1,160 mM NaCl,-7.3,-7.3,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),E6,G18 N1,25 mM NaCl; 4 mM MgCl2,-2.8,-2.8,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C7,C19 C6,160 mM NaCl,9.6,9.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D7,C19 C6,320 mM NaCl,10,10.0,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E7,C19 C6,25 mM NaCl; 4 mM MgCl2,7.4,8.4,-1.0,DIFFERENT,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C8,A20 C1',160 mM NaCl,-6.6,-6.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D8,A20 C1',320 mM NaCl,-19.5,-19.5,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E8,A20 C1',25 mM NaCl; 4 mM MgCl2,-26.4,-26.4,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C9,A20 C8,160 mM NaCl,12.2,12.2,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D9,A20 C8,320 mM NaCl,16.4,16.4,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E9,A20 C8,25 mM NaCl; 4 mM MgCl2,13.6,13.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C10,A20 C2,160 mM NaCl,7.9,7.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D10,A20 C2,320 mM NaCl,4.4,4.4,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E10,A20 C2,25 mM NaCl; 4 mM MgCl2,6.1,6.1,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C11,G21 C1',160 mM NaCl,-6.6,-6.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D11,G21 C1',320 mM NaCl,-13,-13.0,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E11,G21 C1',25 mM NaCl; 4 mM MgCl2,-19.9,-19.9,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C12,G21 C8,160 mM NaCl,15.6,15.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D12,G21 C8,320 mM NaCl,20.8,20.8,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E12,G21 C8,25 mM NaCl; 4 mM MgCl2,18.6,18.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C13,G21 N1,160 mM NaCl,-6.2,-6.2,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),E13,G21 N1,25 mM NaCl; 4 mM MgCl2,-8.5,-8.5,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C14,A22 C8,160 mM NaCl,11.7,11.7,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D14,A22 C8,320 mM NaCl,17.2,17.2,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E14,A22 C8,25 mM NaCl; 4 mM MgCl2,16.4,16.4,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C15,A22 C2,160 mM NaCl,4.9,4.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D15,A22 C2,320 mM NaCl,13.6,13.6,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E15,A22 C2,25 mM NaCl; 4 mM MgCl2,17.9,17.9,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C17,U40 C1',160 mM NaCl,-5.7,-5.7,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D17,U40 C1',320 mM NaCl,-8.7,-8.7,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),C18,U40 C5,160 mM NaCl,14.2,14.2,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D18,U40 C5,320 mM NaCl,14.7,14.7,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E18,U40 C5,25 mM NaCl; 4 mM MgCl2,11.6,11.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C19,C41 C6,160 mM NaCl,11.8,11.8,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D19,C41 C6,320 mM NaCl,15.2,15.2,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E19,C41 C6,25 mM NaCl; 4 mM MgCl2,12.6,12.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C20,C41 C5,160 mM NaCl,11.1,11.1,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D20,C41 C5,320 mM NaCl,11.2,11.2,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E20,C41 C5,25 mM NaCl; 4 mM MgCl2,13.8,13.8,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C21,U42 N3,160 mM NaCl,-5.6,-5.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),E21,U42 N3,25 mM NaCl; 4 mM MgCl2,-7.8,-7.8,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C22,G43 C1',160 mM NaCl,14.6,14.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D22,G43 C1',320 mM NaCl,7.4,7.4,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),C23,G43 C8,160 mM NaCl,13,13.0,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D23,G43 C8,320 mM NaCl,15.5,15.5,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E23,G43 C8,25 mM NaCl; 4 mM MgCl2,11.9,11.9,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C24,G43 N1,160 mM NaCl,-4.3,-4.3,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),E24,G43 N1,25 mM NaCl; 4 mM MgCl2,-2.7,-2.7,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C25,C44 C6,160 mM NaCl,1.3,1.3,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D25,C44 C6,320 mM NaCl,1.2,1.2,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),C26,C44 C5,160 mM NaCl,12,12.0,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D26,C44 C5,320 mM NaCl,17.2,17.2,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),C27,C45 C1',160 mM NaCl,2.9,2.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D27,C45 C1',320 mM NaCl,-1.1,-1.1,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E27,C45 C1',25 mM NaCl; 4 mM MgCl2,-16.9,-16.9,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C28,C45 C6,160 mM NaCl,-5,-5.0,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D28,C45 C6,320 mM NaCl,-4.3,-4.3,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E28,C45 C6,25 mM NaCl; 4 mM MgCl2,-6.9,-6.9,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C29,C45 C5,160 mM NaCl,9.9,9.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D29,C45 C5,320 mM NaCl,11.3,11.3,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),C31,U23 C1',160 mM NaCl,3.4,3.4,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D31,U23 C1',320 mM NaCl,3.3,3.3,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E31,U23 C1',25 mM NaCl; 4 mM MgCl2,0.6,0.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C32,U23 C6,160 mM NaCl,8.4,8.4,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D32,U23 C6,320 mM NaCl,8.3,8.3,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E32,U23 C6,25 mM NaCl; 4 mM MgCl2,5.3,5.3,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C33,U23 C5,160 mM NaCl,-0.5,-0.5,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D33,U23 C5,320 mM NaCl,0.2,0.2,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E33,U23 C5,25 mM NaCl; 4 mM MgCl2,0.5,0.5,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C34,C24 C5,160 mM NaCl,1.1,1.1,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D34,C24 C5,320 mM NaCl,-1.5,-1.5,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E34,C24 C5,25 mM NaCl; 4 mM MgCl2,-1.7,-1.7,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C35,U25 C5,160 mM NaCl,4.7,4.7,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D35,U25 C5,320 mM NaCl,4.5,4.5,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E35,U25 C5,25 mM NaCl; 4 mM MgCl2,2.3,2.3,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C37,G26 C1',160 mM NaCl,-16.4,-16.4,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D37,G26 C1',320 mM NaCl,-17.8,-17.8,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E37,G26 C1',25 mM NaCl; 4 mM MgCl2,5.7,5.7,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C38,G26 C8,160 mM NaCl,16.9,16.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D38,G26 C8,320 mM NaCl,17.9,17.9,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E38,G26 C8,25 mM NaCl; 4 mM MgCl2,17.3,17.3,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C39,G26 N1,160 mM NaCl,-4,-4.0,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),E39,G26 N1,25 mM NaCl; 4 mM MgCl2,-8,-8.0,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C40,A27 C1',160 mM NaCl,-14.5,-14.5,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D40,A27 C1',320 mM NaCl,-13.6,-13.6,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E40,A27 C1',25 mM NaCl; 4 mM MgCl2,-12,-12.0,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C41,A27 C8,160 mM NaCl,14.6,14.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D41,A27 C8,320 mM NaCl,14.8,14.8,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E41,A27 C8,25 mM NaCl; 4 mM MgCl2,12.4,12.4,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C42,A27 C2,160 mM NaCl,16.9,16.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D42,A27 C2,320 mM NaCl,13.7,13.7,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E42,A27 C2,25 mM NaCl; 4 mM MgCl2,16.3,16.3,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C43,G28 C1',160 mM NaCl,-8.9,-8.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D43,G28 C1',320 mM NaCl,-12.8,-12.8,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E43,G28 C1',25 mM NaCl; 4 mM MgCl2,-11.5,-11.5,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C44,G28 C8,160 mM NaCl,16.5,16.5,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D44,G28 C8,320 mM NaCl,18.3,18.3,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E44,G28 C8,25 mM NaCl; 4 mM MgCl2,14.6,14.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),E45,G28 N1,25 mM NaCl; 4 mM MgCl2,-8.4,-8.4,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C46,C29 C6,160 mM NaCl,20.9,20.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D46,C29 C6,320 mM NaCl,22.4,22.4,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E46,C29 C6,25 mM NaCl; 4 mM MgCl2,18.1,18.1,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C47,C29 C5,160 mM NaCl,8.3,8.3,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D47,C29 C5,320 mM NaCl,7.1,7.1,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E47,C29 C5,25 mM NaCl; 4 mM MgCl2,12.8,12.8,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C49,U31 C1',160 mM NaCl,-1.8,-1.8,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D49,U31 C1',320 mM NaCl,-8.4,-8.4,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E49,U31 C1',25 mM NaCl; 4 mM MgCl2,-8.3,-8.3,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C50,U31 C6,160 mM NaCl,18.1,18.1,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D50,U31 C6,320 mM NaCl,19.9,19.9,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E50,U31 C6,25 mM NaCl; 4 mM MgCl2,15.6,15.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C51,U31 C5,160 mM NaCl,16.6,16.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D51,U31 C5,320 mM NaCl,19.1,19.1,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E51,U31 C5,25 mM NaCl; 4 mM MgCl2,15,15.0,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C52,U32 C1',160 mM NaCl,8.1,8.1,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D52,U32 C1',320 mM NaCl,13.1,13.1,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E52,U32 C1',25 mM NaCl; 4 mM MgCl2,11.7,11.7,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C53,U32 C6,160 mM NaCl,9.4,9.4,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D53,U32 C6,320 mM NaCl,10,10.0,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E53,U32 C6,25 mM NaCl; 4 mM MgCl2,10.1,10.1,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C54,U32 C5,160 mM NaCl,6.4,6.4,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D54,U32 C5,320 mM NaCl,12.4,12.4,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E54,U32 C5,25 mM NaCl; 4 mM MgCl2,10.3,10.3,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C55,C33 C1',160 mM NaCl,-10.5,-10.5,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D55,C33 C1',320 mM NaCl,-12.4,-12.4,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E55,C33 C1',25 mM NaCl; 4 mM MgCl2,-10.3,-10.3,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C56,C33 C6,160 mM NaCl,4.2,4.2,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D56,C33 C6,320 mM NaCl,6.4,6.4,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E56,C33 C6,25 mM NaCl; 4 mM MgCl2,6.8,6.8,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C57,C33 C5,160 mM NaCl,0.6,0.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D57,C33 C5,320 mM NaCl,0.8,0.8,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E57,C33 C5,25 mM NaCl; 4 mM MgCl2,0.8,0.8,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C58,G34 C1',160 mM NaCl,6.6,6.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D58,G34 C1',320 mM NaCl,9.9,9.9,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E58,G34 C1',25 mM NaCl; 4 mM MgCl2,9.9,9.9,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C59,G34 C8,160 mM NaCl,10,10.0,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D59,G34 C8,320 mM NaCl,14.9,14.9,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E59,G34 C8,25 mM NaCl; 4 mM MgCl2,14.4,14.4,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C60,G34 N1,160 mM NaCl,-5.6,-5.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),E60,G34 N1,25 mM NaCl; 4 mM MgCl2,-9.3,-9.3,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C62,G36 C8,160 mM NaCl,22.9,22.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D62,G36 C8,320 mM NaCl,25.3,25.3,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E62,G36 C8,25 mM NaCl; 4 mM MgCl2,22.5,22.5,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C64,C37 C5,160 mM NaCl,20.6,20.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D64,C37 C5,320 mM NaCl,22.1,22.1,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E64,C37 C5,25 mM NaCl; 4 mM MgCl2,15.4,15.4,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),E65,U38 C1',25 mM NaCl; 4 mM MgCl2,-8.6,-8.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),D66,U38 C6,320 mM NaCl,16.8,16.8,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E66,U38 C6,25 mM NaCl; 4 mM MgCl2,15.6,15.6,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C67,U38 C5,160 mM NaCl,19.9,19.9,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D67,U38 C5,320 mM NaCl,25.2,25.2,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E67,U38 C5,25 mM NaCl; 4 mM MgCl2,19.9,19.9,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C68,U38 N3,160 mM NaCl,-6.5,-6.5,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),E68,U38 N3,25 mM NaCl; 4 mM MgCl2,-6.5,-6.5,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.
+UUCG-TAR (salt),C69,C39 C5,160 mM NaCl,19.6,19.6,0.0,match,PUB2007_salt_51,
+UUCG-TAR (salt),D69,C39 C5,320 mM NaCl,23.6,23.6,0.0,match,PUB2007_salt_52,
+UUCG-TAR (salt),E69,C39 C5,25 mM NaCl; 4 mM MgCl2,16.4,16.4,0.0,match,PUB2007_salt_53,Local column E says 3 mM; published source says 4 mM. This comparison does not resolve sample identity.

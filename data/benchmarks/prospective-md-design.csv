@@ -1,0 +1,3 @@
+protocol,status,constructs,jobs_per_construct,ns_per_job,estimated_gpu_h_per_job,total_jobs,total_ns,estimated_gpu_h
+Unbiased AMBER MD,planned,64,3,1000,80,192,192000,15360
+Well-tempered metadynamics,planned,64,1,200,96,64,12800,6144
